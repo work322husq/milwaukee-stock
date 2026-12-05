@@ -39,7 +39,7 @@
     <offer id="48001077">
       <article>48001077</article>
       <price>807</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="48001078">
       <article>48001078</article>
@@ -114,7 +114,7 @@
     <offer id="48005292">
       <article>48005292</article>
       <price>748</price>
-      <stock_quantity>21</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="48005571">
       <article>48005571</article>
@@ -184,7 +184,7 @@
     <offer id="48008788">
       <article>48008788</article>
       <price>5551</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="48008789">
       <article>48008789</article>
@@ -389,12 +389,12 @@
     <offer id="48221905">
       <article>48221905</article>
       <price>105</price>
-      <stock_quantity>477</stock_quantity>
+      <stock_quantity>460</stock_quantity>
     </offer>
     <offer id="48221934">
       <article>48221934</article>
       <price>74</price>
-      <stock_quantity>89</stock_quantity>
+      <stock_quantity>69</stock_quantity>
     </offer>
     <offer id="48221950">
       <article>48221950</article>
@@ -409,12 +409,12 @@
     <offer id="48221960">
       <article>48221960</article>
       <price>285</price>
-      <stock_quantity>44</stock_quantity>
+      <stock_quantity>43</stock_quantity>
     </offer>
     <offer id="48221961">
       <article>48221961</article>
       <price>479</price>
-      <stock_quantity>339</stock_quantity>
+      <stock_quantity>333</stock_quantity>
     </offer>
     <offer id="48221962">
       <article>48221962</article>
@@ -439,7 +439,7 @@
     <offer id="48223100">
       <article>48223100</article>
       <price>59</price>
-      <stock_quantity>19477</stock_quantity>
+      <stock_quantity>19378</stock_quantity>
     </offer>
     <offer id="48223101">
       <article>48223101</article>
@@ -474,7 +474,7 @@
     <offer id="48223170">
       <article>48223170</article>
       <price>69</price>
-      <stock_quantity>3604</stock_quantity>
+      <stock_quantity>3602</stock_quantity>
     </offer>
     <offer id="48223201">
       <article>48223201</article>
@@ -499,7 +499,7 @@
     <offer id="48223711">
       <article>48223711</article>
       <price>250</price>
-      <stock_quantity>1441</stock_quantity>
+      <stock_quantity>1402</stock_quantity>
     </offer>
     <offer id="48223721">
       <article>48223721</article>
@@ -509,7 +509,7 @@
     <offer id="48223731">
       <article>48223731</article>
       <price>250</price>
-      <stock_quantity>332</stock_quantity>
+      <stock_quantity>319</stock_quantity>
     </offer>
     <offer id="48224211">
       <article>48224211</article>
@@ -584,7 +584,7 @@
     <offer id="48227218">
       <article>48227218</article>
       <price>4219</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="48227224">
       <article>48227224</article>
@@ -644,7 +644,7 @@
     <offer id="48229731">
       <article>48229731</article>
       <price>1151</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="48229744">
       <article>48229744</article>
@@ -1029,7 +1029,7 @@
     <offer id="48475184">
       <article>48475184</article>
       <price>1005</price>
-      <stock_quantity>24</stock_quantity>
+      <stock_quantity>21</stock_quantity>
     </offer>
     <offer id="48475185">
       <article>48475185</article>
@@ -1039,7 +1039,7 @@
     <offer id="48475186">
       <article>48475186</article>
       <price>991</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="48475187">
       <article>48475187</article>
@@ -1449,7 +1449,7 @@
     <offer id="48532675">
       <article>48532675</article>
       <price>7771</price>
-      <stock_quantity>12</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="48532681">
       <article>48532681</article>
@@ -1809,7 +1809,7 @@
     <offer id="48851101">
       <article>48851101</article>
       <price>455</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="48851103">
       <article>48851103</article>
@@ -1824,7 +1824,7 @@
     <offer id="48851111">
       <article>48851111</article>
       <price>509</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="48851113">
       <article>48851113</article>
@@ -1964,7 +1964,7 @@
     <offer id="48851573">
       <article>48851573</article>
       <price>3855</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="48852202">
       <article>48852202</article>
@@ -2039,17 +2039,17 @@
     <offer id="48894707">
       <article>48894707</article>
       <price>141</price>
-      <stock_quantity>101</stock_quantity>
+      <stock_quantity>100</stock_quantity>
     </offer>
     <offer id="48894708">
       <article>48894708</article>
       <price>150</price>
-      <stock_quantity>149</stock_quantity>
+      <stock_quantity>148</stock_quantity>
     </offer>
     <offer id="48894709">
       <article>48894709</article>
       <price>93</price>
-      <stock_quantity>256</stock_quantity>
+      <stock_quantity>240</stock_quantity>
     </offer>
     <offer id="48894710">
       <article>48894710</article>
@@ -2064,7 +2064,7 @@
     <offer id="48894712">
       <article>48894712</article>
       <price>147</price>
-      <stock_quantity>551</stock_quantity>
+      <stock_quantity>550</stock_quantity>
     </offer>
     <offer id="48894714">
       <article>48894714</article>
@@ -2139,7 +2139,7 @@
     <offer id="48894728">
       <article>48894728</article>
       <price>545</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="48894729">
       <article>48894729</article>
@@ -2149,7 +2149,7 @@
     <offer id="48894763">
       <article>48894763</article>
       <price>118</price>
-      <stock_quantity>255</stock_quantity>
+      <stock_quantity>253</stock_quantity>
     </offer>
     <offer id="48894764">
       <article>48894764</article>
@@ -2159,7 +2159,7 @@
     <offer id="48899261">
       <article>48899261</article>
       <price>2559</price>
-      <stock_quantity>21</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="48899262">
       <article>48899262</article>
@@ -2169,12 +2169,12 @@
     <offer id="48899263">
       <article>48899263</article>
       <price>3608</price>
-      <stock_quantity>22</stock_quantity>
+      <stock_quantity>21</stock_quantity>
     </offer>
     <offer id="48899265">
       <article>48899265</article>
       <price>5971</price>
-      <stock_quantity>15</stock_quantity>
+      <stock_quantity>14</stock_quantity>
     </offer>
     <offer id="48899266">
       <article>48899266</article>
@@ -2264,7 +2264,7 @@
     <offer id="48906005">
       <article>48906005</article>
       <price>635</price>
-      <stock_quantity>40</stock_quantity>
+      <stock_quantity>39</stock_quantity>
     </offer>
     <offer id="48906011">
       <article>48906011</article>
@@ -2374,7 +2374,7 @@
     <offer id="48906062">
       <article>48906062</article>
       <price>933</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="48906063">
       <article>48906063</article>
@@ -2619,7 +2619,7 @@
     <offer id="49224201">
       <article>49224201</article>
       <price>5970</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="49224771">
       <article>49224771</article>
@@ -2639,7 +2639,7 @@
     <offer id="4931411254">
       <article>4931411254</article>
       <price>2243</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4931411742">
       <article>4931411742</article>
@@ -2649,12 +2649,12 @@
     <offer id="4931411958">
       <article>4931411958</article>
       <price>1576</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4931416739">
       <article>4931416739</article>
       <price>2056</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4931428165">
       <article>4931428165</article>
@@ -2914,7 +2914,7 @@
     <offer id="4932307069">
       <article>4932307069</article>
       <price>193</price>
-      <stock_quantity>113</stock_quantity>
+      <stock_quantity>114</stock_quantity>
     </offer>
     <offer id="4932307070">
       <article>4932307070</article>
@@ -2924,7 +2924,7 @@
     <offer id="4932307071">
       <article>4932307071</article>
       <price>222</price>
-      <stock_quantity>36</stock_quantity>
+      <stock_quantity>37</stock_quantity>
     </offer>
     <offer id="4932307072">
       <article>4932307072</article>
@@ -2934,7 +2934,7 @@
     <offer id="4932307073">
       <article>4932307073</article>
       <price>261</price>
-      <stock_quantity>42</stock_quantity>
+      <stock_quantity>43</stock_quantity>
     </offer>
     <offer id="4932307074">
       <article>4932307074</article>
@@ -3649,7 +3649,7 @@
     <offer id="4932346079">
       <article>4932346079</article>
       <price>293</price>
-      <stock_quantity>91</stock_quantity>
+      <stock_quantity>93</stock_quantity>
     </offer>
     <offer id="4932346081">
       <article>4932346081</article>
@@ -3709,7 +3709,7 @@
     <offer id="4932352011">
       <article>4932352011</article>
       <price>268</price>
-      <stock_quantity>22</stock_quantity>
+      <stock_quantity>19</stock_quantity>
     </offer>
     <offer id="4932352012">
       <article>4932352012</article>
@@ -3814,7 +3814,7 @@
     <offer id="4932352032">
       <article>4932352032</article>
       <price>521</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="4932352033">
       <article>4932352033</article>
@@ -3824,7 +3824,7 @@
     <offer id="4932352034">
       <article>4932352034</article>
       <price>804</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932352035">
       <article>4932352035</article>
@@ -4174,7 +4174,7 @@
     <offer id="4932352338">
       <article>4932352338</article>
       <price>1017</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932352342">
       <article>4932352342</article>
@@ -4239,12 +4239,12 @@
     <offer id="4932352355">
       <article>4932352355</article>
       <price>80</price>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932352356">
       <article>4932352356</article>
       <price>80</price>
-      <stock_quantity>125</stock_quantity>
+      <stock_quantity>123</stock_quantity>
     </offer>
     <offer id="4932352357">
       <article>4932352357</article>
@@ -4354,7 +4354,7 @@
     <offer id="4932352381">
       <article>4932352381</article>
       <price>366</price>
-      <stock_quantity>26</stock_quantity>
+      <stock_quantity>23</stock_quantity>
     </offer>
     <offer id="4932352382">
       <article>4932352382</article>
@@ -4364,7 +4364,7 @@
     <offer id="4932352383">
       <article>4932352383</article>
       <price>419</price>
-      <stock_quantity>107</stock_quantity>
+      <stock_quantity>106</stock_quantity>
     </offer>
     <offer id="4932352384">
       <article>4932352384</article>
@@ -4399,7 +4399,7 @@
     <offer id="4932352390">
       <article>4932352390</article>
       <price>959</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932352391">
       <article>4932352391</article>
@@ -4414,7 +4414,7 @@
     <offer id="4932352393">
       <article>4932352393</article>
       <price>673</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932352394">
       <article>4932352394</article>
@@ -4429,7 +4429,7 @@
     <offer id="4932352396">
       <article>4932352396</article>
       <price>1040</price>
-      <stock_quantity>12</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4932352397">
       <article>4932352397</article>
@@ -4444,7 +4444,7 @@
     <offer id="4932352399">
       <article>4932352399</article>
       <price>1536</price>
-      <stock_quantity>29</stock_quantity>
+      <stock_quantity>28</stock_quantity>
     </offer>
     <offer id="4932352400">
       <article>4932352400</article>
@@ -4489,7 +4489,7 @@
     <offer id="4932352466">
       <article>4932352466</article>
       <price>413</price>
-      <stock_quantity>56</stock_quantity>
+      <stock_quantity>55</stock_quantity>
     </offer>
     <offer id="4932352468">
       <article>4932352468</article>
@@ -5075,7 +5075,7 @@
     <offer id="4932352845">
       <article>4932352845</article>
       <price>1307</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932352892">
       <article>4932352892</article>
@@ -5125,7 +5125,7 @@
     <offer id="4932352949">
       <article>4932352949</article>
       <price>848</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932352950">
       <article>4932352950</article>
@@ -5181,7 +5181,7 @@
     <offer id="4932353819">
       <article>4932353819</article>
       <price>274</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932353820">
       <article>4932353820</article>
@@ -5286,7 +5286,7 @@
     <offer id="4932356507">
       <article>4932356507</article>
       <price>1866</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932356508">
       <article>4932356508</article>
@@ -5361,7 +5361,7 @@
     <offer id="4932363138">
       <article>4932363138</article>
       <price>162</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932363139">
       <article>4932363139</article>
@@ -5376,7 +5376,7 @@
     <offer id="4932363141">
       <article>4932363141</article>
       <price>199</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932363142">
       <article>4932363142</article>
@@ -5411,7 +5411,7 @@
     <offer id="4932363148">
       <article>4932363148</article>
       <price>528</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932363248">
       <article>4932363248</article>
@@ -5446,12 +5446,12 @@
     <offer id="4932363256">
       <article>4932363256</article>
       <price>200</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932363258">
       <article>4932363258</article>
       <price>216</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932363260">
       <article>4932363260</article>
@@ -5461,7 +5461,7 @@
     <offer id="4932363262">
       <article>4932363262</article>
       <price>135</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932363263">
       <article>4932363263</article>
@@ -5476,7 +5476,7 @@
     <offer id="4932363267">
       <article>4932363267</article>
       <price>176</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932363268">
       <article>4932363268</article>
@@ -5496,7 +5496,7 @@
     <offer id="4932363271">
       <article>4932363271</article>
       <price>245</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932363272">
       <article>4932363272</article>
@@ -5506,7 +5506,7 @@
     <offer id="4932363274">
       <article>4932363274</article>
       <price>294</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932363276">
       <article>4932363276</article>
@@ -5526,7 +5526,7 @@
     <offer id="4932363279">
       <article>4932363279</article>
       <price>446</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932363281">
       <article>4932363281</article>
@@ -5591,7 +5591,7 @@
     <offer id="4932363469">
       <article>4932363469</article>
       <price>206</price>
-      <stock_quantity>25</stock_quantity>
+      <stock_quantity>22</stock_quantity>
     </offer>
     <offer id="4932363474">
       <article>4932363474</article>
@@ -5601,12 +5601,12 @@
     <offer id="4932363476">
       <article>4932363476</article>
       <price>268</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>15</stock_quantity>
     </offer>
     <offer id="4932363479">
       <article>4932363479</article>
       <price>279</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4932363482">
       <article>4932363482</article>
@@ -5616,7 +5616,7 @@
     <offer id="4932363484">
       <article>4932363484</article>
       <price>289</price>
-      <stock_quantity>114</stock_quantity>
+      <stock_quantity>112</stock_quantity>
     </offer>
     <offer id="4932363489">
       <article>4932363489</article>
@@ -5631,7 +5631,7 @@
     <offer id="4932363499">
       <article>4932363499</article>
       <price>411</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932363502">
       <article>4932363502</article>
@@ -5641,7 +5641,7 @@
     <offer id="4932363504">
       <article>4932363504</article>
       <price>515</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932363509">
       <article>4932363509</article>
@@ -5651,17 +5651,17 @@
     <offer id="4932363514">
       <article>4932363514</article>
       <price>693</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>15</stock_quantity>
     </offer>
     <offer id="4932363519">
       <article>4932363519</article>
       <price>770</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4932363524">
       <article>4932363524</article>
       <price>920</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932363529">
       <article>4932363529</article>
@@ -5691,7 +5691,7 @@
     <offer id="4932363554">
       <article>4932363554</article>
       <price>838</price>
-      <stock_quantity>22</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="4932363559">
       <article>4932363559</article>
@@ -5986,7 +5986,7 @@
     <offer id="4932363706">
       <article>4932363706</article>
       <price>244</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932363707">
       <article>4932363707</article>
@@ -6491,7 +6491,7 @@
     <offer id="4932373086">
       <article>4932373086</article>
       <price>610</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932373136">
       <article>4932373136</article>
@@ -6571,7 +6571,7 @@
     <offer id="4932373323">
       <article>4932373323</article>
       <price>431</price>
-      <stock_quantity>36</stock_quantity>
+      <stock_quantity>32</stock_quantity>
     </offer>
     <offer id="4932373324">
       <article>4932373324</article>
@@ -6636,7 +6636,7 @@
     <offer id="4932373336">
       <article>4932373336</article>
       <price>810</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932373337">
       <article>4932373337</article>
@@ -6711,7 +6711,7 @@
     <offer id="4932373351">
       <article>4932373351</article>
       <price>1480</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932373352">
       <article>4932373352</article>
@@ -6726,7 +6726,7 @@
     <offer id="4932373354">
       <article>4932373354</article>
       <price>2013</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932373355">
       <article>4932373355</article>
@@ -6846,7 +6846,7 @@
     <offer id="4932373392">
       <article>4932373392</article>
       <price>283</price>
-      <stock_quantity>244</stock_quantity>
+      <stock_quantity>243</stock_quantity>
     </offer>
     <offer id="4932373393">
       <article>4932373393</article>
@@ -7241,7 +7241,7 @@
     <offer id="4932399320">
       <article>4932399320</article>
       <price>646</price>
-      <stock_quantity>170</stock_quantity>
+      <stock_quantity>160</stock_quantity>
     </offer>
     <offer id="4932399321">
       <article>4932399321</article>
@@ -7806,7 +7806,7 @@
     <offer id="4932399886">
       <article>4932399886</article>
       <price>4234</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932399887">
       <article>4932399887</article>
@@ -7882,7 +7882,7 @@
       <article>4932430064</article>
       <oldprice>2681</oldprice>
       <price>2299</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932430065">
       <article>4932430065</article>
@@ -8567,7 +8567,7 @@
     <offer id="4932430478">
       <article>4932430478</article>
       <price>152</price>
-      <stock_quantity>2245</stock_quantity>
+      <stock_quantity>2228</stock_quantity>
     </offer>
     <offer id="4932430479">
       <article>4932430479</article>
@@ -8578,11 +8578,6 @@
       <article>4932430480</article>
       <price>2991</price>
       <stock_quantity>2</stock_quantity>
-    </offer>
-    <offer id="4932430483">
-      <article>4932430483</article>
-      <price>7499</price>
-      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932430484">
       <article>4932430484</article>
@@ -8637,7 +8632,7 @@
     <offer id="4932430552">
       <article>4932430552</article>
       <price>861</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932430553">
       <article>4932430553</article>
@@ -8867,7 +8862,7 @@
     <offer id="4932430851">
       <article>4932430851</article>
       <price>108</price>
-      <stock_quantity>410</stock_quantity>
+      <stock_quantity>405</stock_quantity>
     </offer>
     <offer id="4932430853">
       <article>4932430853</article>
@@ -8877,27 +8872,27 @@
     <offer id="4932430854">
       <article>4932430854</article>
       <price>92</price>
-      <stock_quantity>2596</stock_quantity>
+      <stock_quantity>2516</stock_quantity>
     </offer>
     <offer id="4932430855">
       <article>4932430855</article>
       <price>611</price>
-      <stock_quantity>2282</stock_quantity>
+      <stock_quantity>2246</stock_quantity>
     </offer>
     <offer id="4932430856">
       <article>4932430856</article>
       <price>99</price>
-      <stock_quantity>308</stock_quantity>
+      <stock_quantity>248</stock_quantity>
     </offer>
     <offer id="4932430858">
       <article>4932430858</article>
       <price>92</price>
-      <stock_quantity>83</stock_quantity>
+      <stock_quantity>73</stock_quantity>
     </offer>
     <offer id="4932430859">
       <article>4932430859</article>
       <price>108</price>
-      <stock_quantity>615</stock_quantity>
+      <stock_quantity>610</stock_quantity>
     </offer>
     <offer id="4932430861">
       <article>4932430861</article>
@@ -8917,17 +8912,17 @@
     <offer id="4932430865">
       <article>4932430865</article>
       <price>92</price>
-      <stock_quantity>2267</stock_quantity>
+      <stock_quantity>2246</stock_quantity>
     </offer>
     <offer id="4932430866">
       <article>4932430866</article>
       <price>672</price>
-      <stock_quantity>962</stock_quantity>
+      <stock_quantity>945</stock_quantity>
     </offer>
     <offer id="4932430867">
       <article>4932430867</article>
       <price>108</price>
-      <stock_quantity>911</stock_quantity>
+      <stock_quantity>902</stock_quantity>
     </offer>
     <offer id="4932430869">
       <article>4932430869</article>
@@ -8937,7 +8932,7 @@
     <offer id="4932430870">
       <article>4932430870</article>
       <price>92</price>
-      <stock_quantity>1304</stock_quantity>
+      <stock_quantity>1294</stock_quantity>
     </offer>
     <offer id="4932430873">
       <article>4932430873</article>
@@ -8962,7 +8957,7 @@
     <offer id="4932430878">
       <article>4932430878</article>
       <price>108</price>
-      <stock_quantity>238</stock_quantity>
+      <stock_quantity>237</stock_quantity>
     </offer>
     <offer id="4932430880">
       <article>4932430880</article>
@@ -8977,12 +8972,12 @@
     <offer id="4932430882">
       <article>4932430882</article>
       <price>672</price>
-      <stock_quantity>208</stock_quantity>
+      <stock_quantity>198</stock_quantity>
     </offer>
     <offer id="4932430883">
       <article>4932430883</article>
       <price>108</price>
-      <stock_quantity>154</stock_quantity>
+      <stock_quantity>151</stock_quantity>
     </offer>
     <offer id="4932430886">
       <article>4932430886</article>
@@ -8992,7 +8987,7 @@
     <offer id="4932430887">
       <article>4932430887</article>
       <price>92</price>
-      <stock_quantity>976</stock_quantity>
+      <stock_quantity>946</stock_quantity>
     </offer>
     <offer id="4932430889">
       <article>4932430889</article>
@@ -9002,7 +8997,7 @@
     <offer id="4932430890">
       <article>4932430890</article>
       <price>92</price>
-      <stock_quantity>572</stock_quantity>
+      <stock_quantity>486</stock_quantity>
     </offer>
     <offer id="4932430891">
       <article>4932430891</article>
@@ -9032,7 +9027,7 @@
     <offer id="4932430910">
       <article>4932430910</article>
       <price>815</price>
-      <stock_quantity>25</stock_quantity>
+      <stock_quantity>24</stock_quantity>
     </offer>
     <offer id="4932430912">
       <article>4932430912</article>
@@ -9097,7 +9092,7 @@
     <offer id="4932451079">
       <article>4932451079</article>
       <price>4999</price>
-      <stock_quantity>95</stock_quantity>
+      <stock_quantity>82</stock_quantity>
     </offer>
     <offer id="4932451185">
       <article>4932451185</article>
@@ -9123,7 +9118,7 @@
       <article>4932451242</article>
       <oldprice>11395</oldprice>
       <price>9299</price>
-      <stock_quantity>28</stock_quantity>
+      <stock_quantity>30</stock_quantity>
     </offer>
     <offer id="4932451286">
       <article>4932451286</article>
@@ -9153,7 +9148,7 @@
     <offer id="4932451388">
       <article>4932451388</article>
       <price>3199</price>
-      <stock_quantity>131</stock_quantity>
+      <stock_quantity>128</stock_quantity>
     </offer>
     <offer id="4932451395">
       <article>4932451395</article>
@@ -9324,7 +9319,7 @@
     <offer id="4932451502">
       <article>4932451502</article>
       <price>134</price>
-      <stock_quantity>300</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932451503">
       <article>4932451503</article>
@@ -9804,12 +9799,12 @@
     <offer id="4932459084">
       <article>4932459084</article>
       <price>3675</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932459085">
       <article>4932459085</article>
       <price>4562</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932459086">
       <article>4932459086</article>
@@ -9839,7 +9834,7 @@
     <offer id="4932459091">
       <article>4932459091</article>
       <price>983</price>
-      <stock_quantity>53</stock_quantity>
+      <stock_quantity>52</stock_quantity>
     </offer>
     <offer id="4932459092">
       <article>4932459092</article>
@@ -9884,7 +9879,7 @@
     <offer id="4932459100">
       <article>4932459100</article>
       <price>398</price>
-      <stock_quantity>108</stock_quantity>
+      <stock_quantity>107</stock_quantity>
     </offer>
     <offer id="4932459135">
       <article>4932459135</article>
@@ -9979,7 +9974,7 @@
     <offer id="4932459303">
       <article>4932459303</article>
       <price>277</price>
-      <stock_quantity>83</stock_quantity>
+      <stock_quantity>78</stock_quantity>
     </offer>
     <offer id="4932459339">
       <article>4932459339</article>
@@ -10924,7 +10919,7 @@
     <offer id="4932464082">
       <article>4932464082</article>
       <price>3468</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932464083">
       <article>4932464083</article>
@@ -10974,7 +10969,7 @@
     <offer id="4932464240">
       <article>4932464240</article>
       <price>1242</price>
-      <stock_quantity>220</stock_quantity>
+      <stock_quantity>217</stock_quantity>
     </offer>
     <offer id="4932464244">
       <article>4932464244</article>
@@ -11189,7 +11184,7 @@
     <offer id="4932464567">
       <article>4932464567</article>
       <price>1697</price>
-      <stock_quantity>37</stock_quantity>
+      <stock_quantity>36</stock_quantity>
     </offer>
     <offer id="4932464568">
       <article>4932464568</article>
@@ -11209,7 +11204,7 @@
     <offer id="4932464571">
       <article>4932464571</article>
       <price>1722</price>
-      <stock_quantity>50</stock_quantity>
+      <stock_quantity>49</stock_quantity>
     </offer>
     <offer id="4932464572">
       <article>4932464572</article>
@@ -11269,7 +11264,7 @@
     <offer id="4932464674">
       <article>4932464674</article>
       <price>382</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932464675">
       <article>4932464675</article>
@@ -11459,7 +11454,7 @@
     <offer id="4932464715">
       <article>4932464715</article>
       <price>899</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932464716">
       <article>4932464716</article>
@@ -11534,12 +11529,12 @@
     <offer id="4932464855">
       <article>4932464855</article>
       <price>1202</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932464856">
       <article>4932464856</article>
       <price>1576</price>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932464857">
       <article>4932464857</article>
@@ -11724,7 +11719,7 @@
     <offer id="4932464945">
       <article>4932464945</article>
       <price>6443</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932464946">
       <article>4932464946</article>
@@ -11829,7 +11824,7 @@
     <offer id="4932471092">
       <article>4932471092</article>
       <price>140</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932471093">
       <article>4932471093</article>
@@ -11849,12 +11844,12 @@
     <offer id="4932471096">
       <article>4932471096</article>
       <price>168</price>
-      <stock_quantity>112</stock_quantity>
+      <stock_quantity>90</stock_quantity>
     </offer>
     <offer id="4932471097">
       <article>4932471097</article>
       <price>175</price>
-      <stock_quantity>107</stock_quantity>
+      <stock_quantity>95</stock_quantity>
     </offer>
     <offer id="4932471098">
       <article>4932471098</article>
@@ -11889,12 +11884,12 @@
     <offer id="4932471104">
       <article>4932471104</article>
       <price>232</price>
-      <stock_quantity>190</stock_quantity>
+      <stock_quantity>177</stock_quantity>
     </offer>
     <offer id="4932471105">
       <article>4932471105</article>
       <price>260</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="4932471106">
       <article>4932471106</article>
@@ -11904,7 +11899,7 @@
     <offer id="4932471107">
       <article>4932471107</article>
       <price>267</price>
-      <stock_quantity>133</stock_quantity>
+      <stock_quantity>117</stock_quantity>
     </offer>
     <offer id="4932471108">
       <article>4932471108</article>
@@ -11919,7 +11914,7 @@
     <offer id="4932471110">
       <article>4932471110</article>
       <price>318</price>
-      <stock_quantity>42</stock_quantity>
+      <stock_quantity>29</stock_quantity>
     </offer>
     <offer id="4932471111">
       <article>4932471111</article>
@@ -11934,7 +11929,7 @@
     <offer id="4932471131">
       <article>4932471131</article>
       <price>8776</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932471132">
       <article>4932471132</article>
@@ -12264,7 +12259,7 @@
     <offer id="4932471244">
       <article>4932471244</article>
       <price>919</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932471245">
       <article>4932471245</article>
@@ -12319,7 +12314,7 @@
     <offer id="4932471264">
       <article>4932471264</article>
       <price>171</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932471266">
       <article>4932471266</article>
@@ -12354,7 +12349,7 @@
     <offer id="4932471274">
       <article>4932471274</article>
       <price>1528</price>
-      <stock_quantity>251</stock_quantity>
+      <stock_quantity>249</stock_quantity>
     </offer>
     <offer id="4932471290">
       <article>4932471290</article>
@@ -12494,7 +12489,7 @@
     <offer id="4932471319">
       <article>4932471319</article>
       <price>3686</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932471320">
       <article>4932471320</article>
@@ -12599,7 +12594,7 @@
     <offer id="4932471356">
       <article>4932471356</article>
       <price>683</price>
-      <stock_quantity>111</stock_quantity>
+      <stock_quantity>109</stock_quantity>
     </offer>
     <offer id="4932471357">
       <article>4932471357</article>
@@ -12609,7 +12604,7 @@
     <offer id="4932471358">
       <article>4932471358</article>
       <price>1132</price>
-      <stock_quantity>232</stock_quantity>
+      <stock_quantity>231</stock_quantity>
     </offer>
     <offer id="4932471360">
       <article>4932471360</article>
@@ -12659,17 +12654,17 @@
     <offer id="4932471416">
       <article>4932471416</article>
       <price>243</price>
-      <stock_quantity>571</stock_quantity>
+      <stock_quantity>566</stock_quantity>
     </offer>
     <offer id="4932471417">
       <article>4932471417</article>
       <price>243</price>
-      <stock_quantity>669</stock_quantity>
+      <stock_quantity>663</stock_quantity>
     </offer>
     <offer id="4932471418">
       <article>4932471418</article>
       <price>243</price>
-      <stock_quantity>1648</stock_quantity>
+      <stock_quantity>1646</stock_quantity>
     </offer>
     <offer id="4932471419">
       <article>4932471419</article>
@@ -12689,7 +12684,7 @@
     <offer id="4932471428">
       <article>4932471428</article>
       <price>955</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932471429">
       <article>4932471429</article>
@@ -12889,7 +12884,7 @@
     <offer id="4932471556">
       <article>4932471556</article>
       <price>183</price>
-      <stock_quantity>19</stock_quantity>
+      <stock_quantity>16</stock_quantity>
     </offer>
     <offer id="4932471557">
       <article>4932471557</article>
@@ -12924,12 +12919,12 @@
     <offer id="4932471565">
       <article>4932471565</article>
       <price>184</price>
-      <stock_quantity>201</stock_quantity>
+      <stock_quantity>196</stock_quantity>
     </offer>
     <offer id="4932471566">
       <article>4932471566</article>
       <price>89</price>
-      <stock_quantity>602</stock_quantity>
+      <stock_quantity>570</stock_quantity>
     </offer>
     <offer id="4932471569">
       <article>4932471569</article>
@@ -12959,7 +12954,7 @@
     <offer id="4932471574">
       <article>4932471574</article>
       <price>650</price>
-      <stock_quantity>155</stock_quantity>
+      <stock_quantity>143</stock_quantity>
     </offer>
     <offer id="4932471575">
       <article>4932471575</article>
@@ -12979,7 +12974,7 @@
     <offer id="4932471598">
       <article>4932471598</article>
       <price>1482</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932471605">
       <article>4932471605</article>
@@ -12989,7 +12984,7 @@
     <offer id="4932471606">
       <article>4932471606</article>
       <price>699</price>
-      <stock_quantity>539</stock_quantity>
+      <stock_quantity>498</stock_quantity>
     </offer>
     <offer id="4932471607">
       <article>4932471607</article>
@@ -13029,7 +13024,7 @@
     <offer id="4932471614">
       <article>4932471614</article>
       <price>2317</price>
-      <stock_quantity>138</stock_quantity>
+      <stock_quantity>137</stock_quantity>
     </offer>
     <offer id="4932471615">
       <article>4932471615</article>
@@ -13039,7 +13034,7 @@
     <offer id="4932471616">
       <article>4932471616</article>
       <price>2317</price>
-      <stock_quantity>97</stock_quantity>
+      <stock_quantity>95</stock_quantity>
     </offer>
     <offer id="4932471617">
       <article>4932471617</article>
@@ -13049,7 +13044,7 @@
     <offer id="4932471618">
       <article>4932471618</article>
       <price>999</price>
-      <stock_quantity>73</stock_quantity>
+      <stock_quantity>74</stock_quantity>
     </offer>
     <offer id="4932471619">
       <article>4932471619</article>
@@ -13059,7 +13054,7 @@
     <offer id="4932471622">
       <article>4932471622</article>
       <price>999</price>
-      <stock_quantity>232</stock_quantity>
+      <stock_quantity>233</stock_quantity>
     </offer>
     <offer id="4932471623">
       <article>4932471623</article>
@@ -13089,7 +13084,7 @@
     <offer id="4932471635">
       <article>4932471635</article>
       <price>2270</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932471636">
       <article>4932471636</article>
@@ -13159,7 +13154,7 @@
     <offer id="4932471695">
       <article>4932471695</article>
       <price>1553</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932471701">
       <article>4932471701</article>
@@ -13249,7 +13244,7 @@
     <offer id="4932471724">
       <article>4932471724</article>
       <price>3732</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932471725">
       <article>4932471725</article>
@@ -13344,12 +13339,12 @@
     <offer id="4932471774">
       <article>4932471774</article>
       <price>180</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932471775">
       <article>4932471775</article>
       <price>180</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>13</stock_quantity>
     </offer>
     <offer id="4932471776">
       <article>4932471776</article>
@@ -13374,7 +13369,7 @@
     <offer id="4932471780">
       <article>4932471780</article>
       <price>180</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932471781">
       <article>4932471781</article>
@@ -13384,7 +13379,7 @@
     <offer id="4932471782">
       <article>4932471782</article>
       <price>300</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932471783">
       <article>4932471783</article>
@@ -13394,7 +13389,7 @@
     <offer id="4932471784">
       <article>4932471784</article>
       <price>409</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932471785">
       <article>4932471785</article>
@@ -13429,17 +13424,17 @@
     <offer id="4932471791">
       <article>4932471791</article>
       <price>190</price>
-      <stock_quantity>15</stock_quantity>
+      <stock_quantity>13</stock_quantity>
     </offer>
     <offer id="4932471792">
       <article>4932471792</article>
       <price>175</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932471793">
       <article>4932471793</article>
       <price>240</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="4932471794">
       <article>4932471794</article>
@@ -13479,7 +13474,7 @@
     <offer id="4932471801">
       <article>4932471801</article>
       <price>234</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932471802">
       <article>4932471802</article>
@@ -13504,7 +13499,7 @@
     <offer id="4932471807">
       <article>4932471807</article>
       <price>1113</price>
-      <stock_quantity>123</stock_quantity>
+      <stock_quantity>122</stock_quantity>
     </offer>
     <offer id="4932471808">
       <article>4932471808</article>
@@ -13514,12 +13509,12 @@
     <offer id="4932471809">
       <article>4932471809</article>
       <price>1135</price>
-      <stock_quantity>64</stock_quantity>
+      <stock_quantity>63</stock_quantity>
     </offer>
     <offer id="4932471810">
       <article>4932471810</article>
       <price>327</price>
-      <stock_quantity>104</stock_quantity>
+      <stock_quantity>97</stock_quantity>
     </offer>
     <offer id="4932471817">
       <article>4932471817</article>
@@ -13539,7 +13534,7 @@
     <offer id="4932471823">
       <article>4932471823</article>
       <price>430</price>
-      <stock_quantity>112</stock_quantity>
+      <stock_quantity>106</stock_quantity>
     </offer>
     <offer id="4932471824">
       <article>4932471824</article>
@@ -13754,7 +13749,7 @@
     <offer id="4932471955">
       <article>4932471955</article>
       <price>145</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932471956">
       <article>4932471956</article>
@@ -13769,7 +13764,7 @@
     <offer id="4932471958">
       <article>4932471958</article>
       <price>189</price>
-      <stock_quantity>601</stock_quantity>
+      <stock_quantity>599</stock_quantity>
     </offer>
     <offer id="4932471959">
       <article>4932471959</article>
@@ -13969,7 +13964,7 @@
     <offer id="4932472091">
       <article>4932472091</article>
       <price>660</price>
-      <stock_quantity>46</stock_quantity>
+      <stock_quantity>43</stock_quantity>
     </offer>
     <offer id="4932472105">
       <article>4932472105</article>
@@ -13999,7 +13994,7 @@
     <offer id="4932472119">
       <article>4932472119</article>
       <price>6182</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="4932472120">
       <article>4932472120</article>
@@ -14024,7 +14019,7 @@
     <offer id="4932472124">
       <article>4932472124</article>
       <price>1085</price>
-      <stock_quantity>59</stock_quantity>
+      <stock_quantity>54</stock_quantity>
     </offer>
     <offer id="4932472125">
       <article>4932472125</article>
@@ -14624,7 +14619,7 @@
     <offer id="4932478253">
       <article>4932478253</article>
       <price>956</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932478254">
       <article>4932478254</article>
@@ -14634,7 +14629,7 @@
     <offer id="4932478255">
       <article>4932478255</article>
       <price>1438</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932478264">
       <article>4932478264</article>
@@ -15279,7 +15274,7 @@
     <offer id="4932478656">
       <article>4932478656</article>
       <price>1982</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932478657">
       <article>4932478657</article>
@@ -15304,7 +15299,7 @@
     <offer id="4932478661">
       <article>4932478661</article>
       <price>836</price>
-      <stock_quantity>15</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932478662">
       <article>4932478662</article>
@@ -15314,7 +15309,7 @@
     <offer id="4932478663">
       <article>4932478663</article>
       <price>1146</price>
-      <stock_quantity>84</stock_quantity>
+      <stock_quantity>83</stock_quantity>
     </offer>
     <offer id="4932478664">
       <article>4932478664</article>
@@ -15414,7 +15409,7 @@
     <offer id="4932478719">
       <article>4932478719</article>
       <price>298</price>
-      <stock_quantity>74</stock_quantity>
+      <stock_quantity>71</stock_quantity>
     </offer>
     <offer id="4932478720">
       <article>4932478720</article>
@@ -15569,7 +15564,7 @@
     <offer id="4932478803">
       <article>4932478803</article>
       <price>182</price>
-      <stock_quantity>505</stock_quantity>
+      <stock_quantity>488</stock_quantity>
     </offer>
     <offer id="4932478806">
       <article>4932478806</article>
@@ -15654,7 +15649,7 @@
     <offer id="4932478897">
       <article>4932478897</article>
       <price>915</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932478898">
       <article>4932478898</article>
@@ -15674,7 +15669,7 @@
     <offer id="4932478908">
       <article>4932478908</article>
       <price>499</price>
-      <stock_quantity>416</stock_quantity>
+      <stock_quantity>415</stock_quantity>
     </offer>
     <offer id="4932478909">
       <article>4932478909</article>
@@ -15824,7 +15819,7 @@
     <offer id="4932478959">
       <article>4932478959</article>
       <price>3307</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932478962">
       <article>4932478962</article>
@@ -15874,7 +15869,7 @@
     <offer id="4932479004">
       <article>4932479004</article>
       <price>3999</price>
-      <stock_quantity>175</stock_quantity>
+      <stock_quantity>173</stock_quantity>
     </offer>
     <offer id="4932479005">
       <article>4932479005</article>
@@ -15939,7 +15934,7 @@
     <offer id="4932479023">
       <article>4932479023</article>
       <price>4999</price>
-      <stock_quantity>420</stock_quantity>
+      <stock_quantity>417</stock_quantity>
     </offer>
     <offer id="4932479024">
       <article>4932479024</article>
@@ -16099,7 +16094,7 @@
     <offer id="4932479065">
       <article>4932479065</article>
       <price>4501</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932479066">
       <article>4932479066</article>
@@ -16339,7 +16334,7 @@
     <offer id="4932479228">
       <article>4932479228</article>
       <price>499</price>
-      <stock_quantity>501</stock_quantity>
+      <stock_quantity>500</stock_quantity>
     </offer>
     <offer id="4932479237">
       <article>4932479237</article>
@@ -16734,12 +16729,12 @@
     <offer id="4932479465">
       <article>4932479465</article>
       <price>476</price>
-      <stock_quantity>23</stock_quantity>
+      <stock_quantity>22</stock_quantity>
     </offer>
     <offer id="4932479466">
       <article>4932479466</article>
       <price>665</price>
-      <stock_quantity>80</stock_quantity>
+      <stock_quantity>78</stock_quantity>
     </offer>
     <offer id="4932479467">
       <article>4932479467</article>
@@ -16979,12 +16974,12 @@
     <offer id="4932479558">
       <article>4932479558</article>
       <price>99</price>
-      <stock_quantity>31</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932479559">
       <article>4932479559</article>
       <price>79</price>
-      <stock_quantity>391</stock_quantity>
+      <stock_quantity>318</stock_quantity>
     </offer>
     <offer id="4932479560">
       <article>4932479560</article>
@@ -17004,7 +16999,7 @@
     <offer id="4932479563">
       <article>4932479563</article>
       <price>999</price>
-      <stock_quantity>66</stock_quantity>
+      <stock_quantity>58</stock_quantity>
     </offer>
     <offer id="4932479564">
       <article>4932479564</article>
@@ -17034,7 +17029,7 @@
     <offer id="4932479569">
       <article>4932479569</article>
       <price>1637</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932479571">
       <article>4932479571</article>
@@ -17064,7 +17059,7 @@
     <offer id="4932479577">
       <article>4932479577</article>
       <price>40</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932479578">
       <article>4932479578</article>
@@ -17074,7 +17069,7 @@
     <offer id="4932479579">
       <article>4932479579</article>
       <price>138</price>
-      <stock_quantity>309</stock_quantity>
+      <stock_quantity>304</stock_quantity>
     </offer>
     <offer id="4932479580">
       <article>4932479580</article>
@@ -17269,7 +17264,7 @@
     <offer id="4932479704">
       <article>4932479704</article>
       <price>376</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932479705">
       <article>4932479705</article>
@@ -17284,7 +17279,7 @@
     <offer id="4932479707">
       <article>4932479707</article>
       <price>69</price>
-      <stock_quantity>303</stock_quantity>
+      <stock_quantity>306</stock_quantity>
     </offer>
     <offer id="4932479708">
       <article>4932479708</article>
@@ -17324,7 +17319,7 @@
     <offer id="4932479716">
       <article>4932479716</article>
       <price>499</price>
-      <stock_quantity>351</stock_quantity>
+      <stock_quantity>352</stock_quantity>
     </offer>
     <offer id="4932479717">
       <article>4932479717</article>
@@ -17369,7 +17364,7 @@
     <offer id="4932479728">
       <article>4932479728</article>
       <price>249</price>
-      <stock_quantity>1736</stock_quantity>
+      <stock_quantity>1733</stock_quantity>
     </offer>
     <offer id="4932479729">
       <article>4932479729</article>
@@ -17384,7 +17379,7 @@
     <offer id="4932479731">
       <article>4932479731</article>
       <price>1635</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932479776">
       <article>4932479776</article>
@@ -17634,7 +17629,7 @@
     <offer id="4932479897">
       <article>4932479897</article>
       <price>2858</price>
-      <stock_quantity>17</stock_quantity>
+      <stock_quantity>14</stock_quantity>
     </offer>
     <offer id="4932479900">
       <article>4932479900</article>
@@ -17704,7 +17699,7 @@
     <offer id="4932479922">
       <article>4932479922</article>
       <price>99</price>
-      <stock_quantity>3507</stock_quantity>
+      <stock_quantity>3501</stock_quantity>
     </offer>
     <offer id="4932479923">
       <article>4932479923</article>
@@ -18194,7 +18189,7 @@
     <offer id="4932480064">
       <article>4932480064</article>
       <price>4999</price>
-      <stock_quantity>28</stock_quantity>
+      <stock_quantity>27</stock_quantity>
     </offer>
     <offer id="4932480065">
       <article>4932480065</article>
@@ -18279,7 +18274,7 @@
     <offer id="4932480107">
       <article>4932480107</article>
       <price>408</price>
-      <stock_quantity>115</stock_quantity>
+      <stock_quantity>103</stock_quantity>
     </offer>
     <offer id="4932480108">
       <article>4932480108</article>
@@ -18319,7 +18314,7 @@
     <offer id="4932480130">
       <article>4932480130</article>
       <price>119</price>
-      <stock_quantity>73</stock_quantity>
+      <stock_quantity>74</stock_quantity>
     </offer>
     <offer id="4932480131">
       <article>4932480131</article>
@@ -18409,7 +18404,7 @@
     <offer id="4932480162">
       <article>4932480162</article>
       <price>14999</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="4932480164">
       <article>4932480164</article>
@@ -19139,7 +19134,7 @@
     <offer id="4932480325">
       <article>4932480325</article>
       <price>499</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932480326">
       <article>4932480326</article>
@@ -19169,7 +19164,7 @@
     <offer id="4932480331">
       <article>4932480331</article>
       <price>437</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932480332">
       <article>4932480332</article>
@@ -19189,7 +19184,7 @@
     <offer id="4932480335">
       <article>4932480335</article>
       <price>553</price>
-      <stock_quantity>37</stock_quantity>
+      <stock_quantity>36</stock_quantity>
     </offer>
     <offer id="4932480336">
       <article>4932480336</article>
@@ -19214,7 +19209,7 @@
     <offer id="4932480340">
       <article>4932480340</article>
       <price>604</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932480341">
       <article>4932480341</article>
@@ -19224,7 +19219,7 @@
     <offer id="4932480342">
       <article>4932480342</article>
       <price>655</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932480343">
       <article>4932480343</article>
@@ -19254,12 +19249,12 @@
     <offer id="4932480348">
       <article>4932480348</article>
       <price>861</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932480349">
       <article>4932480349</article>
       <price>861</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932480350">
       <article>4932480350</article>
@@ -19274,7 +19269,7 @@
     <offer id="4932480352">
       <article>4932480352</article>
       <price>578</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932480353">
       <article>4932480353</article>
@@ -19289,12 +19284,12 @@
     <offer id="4932480355">
       <article>4932480355</article>
       <price>559</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4932480356">
       <article>4932480356</article>
       <price>1154</price>
-      <stock_quantity>178</stock_quantity>
+      <stock_quantity>176</stock_quantity>
     </offer>
     <offer id="4932480357">
       <article>4932480357</article>
@@ -19784,7 +19779,7 @@
     <offer id="4932480456">
       <article>4932480456</article>
       <price>2299</price>
-      <stock_quantity>133</stock_quantity>
+      <stock_quantity>132</stock_quantity>
     </offer>
     <offer id="4932480457">
       <article>4932480457</article>
@@ -20254,7 +20249,7 @@
     <offer id="4932480621">
       <article>4932480621</article>
       <price>1982</price>
-      <stock_quantity>15</stock_quantity>
+      <stock_quantity>14</stock_quantity>
     </offer>
     <offer id="4932480622">
       <article>4932480622</article>
@@ -20359,7 +20354,7 @@
     <offer id="4932480647">
       <article>4932480647</article>
       <price>407</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932480648">
       <article>4932480648</article>
@@ -21259,7 +21254,7 @@
     <offer id="4932480941">
       <article>4932480941</article>
       <price>530</price>
-      <stock_quantity>548</stock_quantity>
+      <stock_quantity>547</stock_quantity>
     </offer>
     <offer id="4932480943">
       <article>4932480943</article>
@@ -21304,7 +21299,7 @@
     <offer id="4932480978">
       <article>4932480978</article>
       <price>1169</price>
-      <stock_quantity>24</stock_quantity>
+      <stock_quantity>22</stock_quantity>
     </offer>
     <offer id="4932480979">
       <article>4932480979</article>
@@ -21349,7 +21344,7 @@
     <offer id="4932492006">
       <article>4932492006</article>
       <price>1864</price>
-      <stock_quantity>81</stock_quantity>
+      <stock_quantity>78</stock_quantity>
     </offer>
     <offer id="4932492007">
       <article>4932492007</article>
@@ -21374,7 +21369,7 @@
     <offer id="4932492015">
       <article>4932492015</article>
       <price>999</price>
-      <stock_quantity>110</stock_quantity>
+      <stock_quantity>109</stock_quantity>
     </offer>
     <offer id="4932492016">
       <article>4932492016</article>
@@ -21600,7 +21595,7 @@
       <article>4932492131</article>
       <oldprice>13064</oldprice>
       <price>10499</price>
-      <stock_quantity>100</stock_quantity>
+      <stock_quantity>92</stock_quantity>
     </offer>
     <offer id="4932492143">
       <article>4932492143</article>
@@ -21610,7 +21605,7 @@
     <offer id="4932492144">
       <article>4932492144</article>
       <price>250</price>
-      <stock_quantity>79</stock_quantity>
+      <stock_quantity>74</stock_quantity>
     </offer>
     <offer id="4932492145">
       <article>4932492145</article>
@@ -22500,7 +22495,7 @@
     <offer id="4932492375">
       <article>4932492375</article>
       <price>1407</price>
-      <stock_quantity>86</stock_quantity>
+      <stock_quantity>82</stock_quantity>
     </offer>
     <offer id="4932492376">
       <article>4932492376</article>
@@ -22520,7 +22515,7 @@
     <offer id="4932492379">
       <article>4932492379</article>
       <price>626</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932492389">
       <article>4932492389</article>
@@ -22695,7 +22690,7 @@
     <offer id="4932492434">
       <article>4932492434</article>
       <price>402</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932492435">
       <article>4932492435</article>
@@ -22730,7 +22725,7 @@
     <offer id="4932492441">
       <article>4932492441</article>
       <price>423</price>
-      <stock_quantity>90</stock_quantity>
+      <stock_quantity>84</stock_quantity>
     </offer>
     <offer id="4932492442">
       <article>4932492442</article>
@@ -22795,7 +22790,7 @@
     <offer id="4932492460">
       <article>4932492460</article>
       <price>2852</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932492461">
       <article>4932492461</article>
@@ -23362,7 +23357,7 @@
       <article>4932492651</article>
       <oldprice>19516</oldprice>
       <price>14499</price>
-      <stock_quantity>80</stock_quantity>
+      <stock_quantity>76</stock_quantity>
     </offer>
     <offer id="4932492660">
       <article>4932492660</article>
@@ -23552,7 +23547,7 @@
     <offer id="4932492703">
       <article>4932492703</article>
       <price>2695</price>
-      <stock_quantity>28</stock_quantity>
+      <stock_quantity>27</stock_quantity>
     </offer>
     <offer id="4932492704">
       <article>4932492704</article>
@@ -23937,7 +23932,7 @@
     <offer id="4932492812">
       <article>4932492812</article>
       <price>1259</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932492848">
       <article>4932492848</article>
@@ -24017,7 +24012,7 @@
     <offer id="4932492869">
       <article>4932492869</article>
       <price>399</price>
-      <stock_quantity>28</stock_quantity>
+      <stock_quantity>27</stock_quantity>
     </offer>
     <offer id="4932492871">
       <article>4932492871</article>
@@ -24207,7 +24202,7 @@
     <offer id="4932492939">
       <article>4932492939</article>
       <price>509</price>
-      <stock_quantity>789</stock_quantity>
+      <stock_quantity>786</stock_quantity>
     </offer>
     <offer id="4932492941">
       <article>4932492941</article>
@@ -24232,7 +24227,7 @@
     <offer id="4932492946">
       <article>4932492946</article>
       <price>8999</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932492947">
       <article>4932492947</article>
@@ -25157,7 +25152,7 @@
     <offer id="4932493190">
       <article>4932493190</article>
       <price>12877</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932493197">
       <article>4932493197</article>
@@ -25307,7 +25302,7 @@
     <offer id="4932493238">
       <article>4932493238</article>
       <price>957</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932493239">
       <article>4932493239</article>
@@ -25517,7 +25512,7 @@
     <offer id="4932493371">
       <article>4932493371</article>
       <price>569</price>
-      <stock_quantity>23</stock_quantity>
+      <stock_quantity>22</stock_quantity>
     </offer>
     <offer id="4932493372">
       <article>4932493372</article>
@@ -25762,7 +25757,7 @@
     <offer id="4932493473">
       <article>4932493473</article>
       <price>1841</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932493474">
       <article>4932493474</article>
@@ -25817,12 +25812,12 @@
     <offer id="4932493560">
       <article>4932493560</article>
       <price>1590</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932493568">
       <article>4932493568</article>
       <price>5999</price>
-      <stock_quantity>25</stock_quantity>
+      <stock_quantity>27</stock_quantity>
     </offer>
     <offer id="4932493574">
       <article>4932493574</article>
@@ -25897,7 +25892,7 @@
     <offer id="4932493615">
       <article>4932493615</article>
       <price>1695</price>
-      <stock_quantity>37</stock_quantity>
+      <stock_quantity>36</stock_quantity>
     </offer>
     <offer id="4932493616">
       <article>4932493616</article>
@@ -26032,7 +26027,7 @@
     <offer id="4932493656">
       <article>4932493656</article>
       <price>2641</price>
-      <stock_quantity>32</stock_quantity>
+      <stock_quantity>31</stock_quantity>
     </offer>
     <offer id="4932493657">
       <article>4932493657</article>
@@ -26582,7 +26577,7 @@
     <offer id="4932493767">
       <article>4932493767</article>
       <price>9120</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932493768">
       <article>4932493768</article>
@@ -26782,7 +26777,7 @@
     <offer id="4932493814">
       <article>4932493814</article>
       <price>1365</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932493815">
       <article>4932493815</article>
@@ -26997,7 +26992,7 @@
     <offer id="4932493865">
       <article>4932493865</article>
       <price>1874</price>
-      <stock_quantity>126</stock_quantity>
+      <stock_quantity>124</stock_quantity>
     </offer>
     <offer id="4932493868">
       <article>4932493868</article>
@@ -27007,7 +27002,7 @@
     <offer id="4932493869">
       <article>4932493869</article>
       <price>1936</price>
-      <stock_quantity>136</stock_quantity>
+      <stock_quantity>133</stock_quantity>
     </offer>
     <offer id="4932493871">
       <article>4932493871</article>
@@ -27017,7 +27012,7 @@
     <offer id="4932493872">
       <article>4932493872</article>
       <price>1488</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="4932493873">
       <article>4932493873</article>
@@ -27027,7 +27022,7 @@
     <offer id="4932493874">
       <article>4932493874</article>
       <price>149</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932493875">
       <article>4932493875</article>
@@ -27377,7 +27372,7 @@
     <offer id="4932498002">
       <article>4932498002</article>
       <price>107</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4932498010">
       <article>4932498010</article>
@@ -27802,7 +27797,7 @@
     <offer id="4932498174">
       <article>4932498174</article>
       <price>1618</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932498175">
       <article>4932498175</article>
@@ -27887,7 +27882,7 @@
     <offer id="4932498201">
       <article>4932498201</article>
       <price>105</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932498227">
       <article>4932498227</article>
@@ -28002,7 +27997,7 @@
     <offer id="4932498269">
       <article>4932498269</article>
       <price>1207</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932498270">
       <article>4932498270</article>
@@ -28107,12 +28102,12 @@
     <offer id="4932498290">
       <article>4932498290</article>
       <price>2097</price>
-      <stock_quantity>12</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="4932498291">
       <article>4932498291</article>
       <price>2097</price>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932498292">
       <article>4932498292</article>
@@ -28618,7 +28613,7 @@
     <offer id="4932498483">
       <article>4932498483</article>
       <price>1299</price>
-      <stock_quantity>59</stock_quantity>
+      <stock_quantity>58</stock_quantity>
     </offer>
     <offer id="4932498484">
       <article>4932498484</article>
@@ -28638,7 +28633,7 @@
     <offer id="4932498487">
       <article>4932498487</article>
       <price>1466</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932498488">
       <article>4932498488</article>
@@ -28658,7 +28653,7 @@
     <offer id="4932498491">
       <article>4932498491</article>
       <price>499</price>
-      <stock_quantity>21</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="4932498492">
       <article>4932498492</article>
@@ -28688,7 +28683,7 @@
     <offer id="4932498497">
       <article>4932498497</article>
       <price>1165</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4932498498">
       <article>4932498498</article>
@@ -28703,7 +28698,7 @@
     <offer id="4932498500">
       <article>4932498500</article>
       <price>1165</price>
-      <stock_quantity>29</stock_quantity>
+      <stock_quantity>28</stock_quantity>
     </offer>
     <offer id="4932498501">
       <article>4932498501</article>
@@ -28883,7 +28878,7 @@
     <offer id="4932498551">
       <article>4932498551</article>
       <price>19610</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932498557">
       <article>4932498557</article>
@@ -28953,12 +28948,12 @@
     <offer id="4932498628">
       <article>4932498628</article>
       <price>2915</price>
-      <stock_quantity>37</stock_quantity>
+      <stock_quantity>36</stock_quantity>
     </offer>
     <offer id="4932498629">
       <article>4932498629</article>
       <price>3604</price>
-      <stock_quantity>56</stock_quantity>
+      <stock_quantity>54</stock_quantity>
     </offer>
     <offer id="4932498633">
       <article>4932498633</article>
@@ -29353,7 +29348,7 @@
     <offer id="4932498763">
       <article>4932498763</article>
       <price>1514</price>
-      <stock_quantity>29</stock_quantity>
+      <stock_quantity>30</stock_quantity>
     </offer>
     <offer id="4932498764">
       <article>4932498764</article>
@@ -29363,7 +29358,7 @@
     <offer id="4932498765">
       <article>4932498765</article>
       <price>1794</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932498766">
       <article>4932498766</article>
@@ -29378,7 +29373,7 @@
     <offer id="4932498768">
       <article>4932498768</article>
       <price>1295</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932498769">
       <article>4932498769</article>
@@ -29398,32 +29393,32 @@
     <offer id="4932498772">
       <article>4932498772</article>
       <price>1003</price>
-      <stock_quantity>109</stock_quantity>
+      <stock_quantity>108</stock_quantity>
     </offer>
     <offer id="4932498774">
       <article>4932498774</article>
       <price>1233</price>
-      <stock_quantity>29</stock_quantity>
+      <stock_quantity>28</stock_quantity>
     </offer>
     <offer id="4932498776">
       <article>4932498776</article>
       <price>636</price>
-      <stock_quantity>232</stock_quantity>
+      <stock_quantity>230</stock_quantity>
     </offer>
     <offer id="4932498778">
       <article>4932498778</article>
       <price>936</price>
-      <stock_quantity>368</stock_quantity>
+      <stock_quantity>367</stock_quantity>
     </offer>
     <offer id="4932498779">
       <article>4932498779</article>
       <price>953</price>
-      <stock_quantity>23</stock_quantity>
+      <stock_quantity>22</stock_quantity>
     </offer>
     <offer id="4932498780">
       <article>4932498780</article>
       <price>1105</price>
-      <stock_quantity>47</stock_quantity>
+      <stock_quantity>45</stock_quantity>
     </offer>
     <offer id="4932498781">
       <article>4932498781</article>
@@ -29433,17 +29428,17 @@
     <offer id="4932498782">
       <article>4932498782</article>
       <price>516</price>
-      <stock_quantity>154</stock_quantity>
+      <stock_quantity>152</stock_quantity>
     </offer>
     <offer id="4932498783">
       <article>4932498783</article>
       <price>690</price>
-      <stock_quantity>285</stock_quantity>
+      <stock_quantity>289</stock_quantity>
     </offer>
     <offer id="4932498785">
       <article>4932498785</article>
       <price>842</price>
-      <stock_quantity>97</stock_quantity>
+      <stock_quantity>93</stock_quantity>
     </offer>
     <offer id="4932498789">
       <article>4932498789</article>
@@ -29463,7 +29458,7 @@
     <offer id="4932498792">
       <article>4932498792</article>
       <price>1789</price>
-      <stock_quantity>39</stock_quantity>
+      <stock_quantity>40</stock_quantity>
     </offer>
     <offer id="4932498794">
       <article>4932498794</article>
@@ -30128,7 +30123,7 @@
     <offer id="4932498978">
       <article>4932498978</article>
       <price>1970</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932498984">
       <article>4932498984</article>
@@ -30168,7 +30163,7 @@
     <offer id="4932499014">
       <article>4932499014</article>
       <price>1166</price>
-      <stock_quantity>35</stock_quantity>
+      <stock_quantity>33</stock_quantity>
     </offer>
     <offer id="4932499016">
       <article>4932499016</article>
@@ -30183,27 +30178,27 @@
     <offer id="4932499018">
       <article>4932499018</article>
       <price>1166</price>
-      <stock_quantity>24</stock_quantity>
+      <stock_quantity>23</stock_quantity>
     </offer>
     <offer id="4932499019">
       <article>4932499019</article>
       <price>1328</price>
-      <stock_quantity>30</stock_quantity>
+      <stock_quantity>29</stock_quantity>
     </offer>
     <offer id="4932499020">
       <article>4932499020</article>
       <price>2915</price>
-      <stock_quantity>90</stock_quantity>
+      <stock_quantity>88</stock_quantity>
     </offer>
     <offer id="4932499021">
       <article>4932499021</article>
       <price>1548</price>
-      <stock_quantity>47</stock_quantity>
+      <stock_quantity>46</stock_quantity>
     </offer>
     <offer id="4932499022">
       <article>4932499022</article>
       <price>1834</price>
-      <stock_quantity>404</stock_quantity>
+      <stock_quantity>389</stock_quantity>
     </offer>
     <offer id="4932499023">
       <article>4932499023</article>
@@ -30466,7 +30461,7 @@
     <offer id="4932499203">
       <article>4932499203</article>
       <price>1402</price>
-      <stock_quantity>35</stock_quantity>
+      <stock_quantity>34</stock_quantity>
     </offer>
     <offer id="4932499204">
       <article>4932499204</article>
@@ -30486,7 +30481,7 @@
     <offer id="4932499207">
       <article>4932499207</article>
       <price>1514</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="4932499208">
       <article>4932499208</article>
@@ -30496,7 +30491,7 @@
     <offer id="4932499209">
       <article>4932499209</article>
       <price>1974</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4932499210">
       <article>4932499210</article>
@@ -30531,7 +30526,7 @@
     <offer id="4932499257">
       <article>4932499257</article>
       <price>201</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932499258">
       <article>4932499258</article>
@@ -30696,7 +30691,7 @@
     <offer id="4932499348">
       <article>4932499348</article>
       <price>4293</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4932499365">
       <article>4932499365</article>
@@ -30751,12 +30746,12 @@
     <offer id="4932499381">
       <article>4932499381</article>
       <price>1378</price>
-      <stock_quantity>53</stock_quantity>
+      <stock_quantity>47</stock_quantity>
     </offer>
     <offer id="4932499382">
       <article>4932499382</article>
       <price>1378</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="4932499383">
       <article>4932499383</article>
@@ -30771,7 +30766,7 @@
     <offer id="4932499385">
       <article>4932499385</article>
       <price>1378</price>
-      <stock_quantity>16</stock_quantity>
+      <stock_quantity>14</stock_quantity>
     </offer>
     <offer id="4932499386">
       <article>4932499386</article>
@@ -30952,7 +30947,7 @@
     <offer id="4932499518">
       <article>4932499518</article>
       <price>1133</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="4932499519">
       <article>4932499519</article>
@@ -30972,7 +30967,7 @@
     <offer id="4932499522">
       <article>4932499522</article>
       <price>1800</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="4932499523">
       <article>4932499523</article>
@@ -31012,7 +31007,7 @@
     <offer id="4932499763">
       <article>4932499763</article>
       <price>3265</price>
-      <stock_quantity>74</stock_quantity>
+      <stock_quantity>73</stock_quantity>
     </offer>
     <offer id="4932499764">
       <article>4932499764</article>
@@ -31367,7 +31362,7 @@
     <offer id="4932500142">
       <article>4932500142</article>
       <price>42347</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4932500144">
       <article>4932500144</article>
@@ -31767,7 +31762,7 @@
     <offer id="4932500353">
       <article>4932500353</article>
       <price>113</price>
-      <stock_quantity>270</stock_quantity>
+      <stock_quantity>240</stock_quantity>
     </offer>
     <offer id="4932500354">
       <article>4932500354</article>
@@ -31777,22 +31772,22 @@
     <offer id="4932500355">
       <article>4932500355</article>
       <price>109</price>
-      <stock_quantity>23</stock_quantity>
+      <stock_quantity>30</stock_quantity>
     </offer>
     <offer id="4932500356">
       <article>4932500356</article>
       <price>109</price>
-      <stock_quantity>123</stock_quantity>
+      <stock_quantity>122</stock_quantity>
     </offer>
     <offer id="4932500357">
       <article>4932500357</article>
       <price>110</price>
-      <stock_quantity>40</stock_quantity>
+      <stock_quantity>41</stock_quantity>
     </offer>
     <offer id="4932500358">
       <article>4932500358</article>
       <price>183</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932500359">
       <article>4932500359</article>
@@ -31802,7 +31797,7 @@
     <offer id="4932500360">
       <article>4932500360</article>
       <price>185</price>
-      <stock_quantity>34</stock_quantity>
+      <stock_quantity>33</stock_quantity>
     </offer>
     <offer id="4932500361">
       <article>4932500361</article>
@@ -31887,7 +31882,7 @@
     <offer id="4932500377">
       <article>4932500377</article>
       <price>192</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4932500378">
       <article>4932500378</article>
@@ -31902,7 +31897,7 @@
     <offer id="4932500380">
       <article>4932500380</article>
       <price>181</price>
-      <stock_quantity>220</stock_quantity>
+      <stock_quantity>218</stock_quantity>
     </offer>
     <offer id="4932500381">
       <article>4932500381</article>
@@ -31937,7 +31932,7 @@
     <offer id="4932500387">
       <article>4932500387</article>
       <price>180</price>
-      <stock_quantity>21</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="4932500388">
       <article>4932500388</article>
@@ -32102,7 +32097,7 @@
     <offer id="4932500420">
       <article>4932500420</article>
       <price>5332</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>16</stock_quantity>
     </offer>
     <offer id="4932500430">
       <article>4932500430</article>
@@ -32897,7 +32892,7 @@
     <offer id="4932500662">
       <article>4932500662</article>
       <price>1272</price>
-      <stock_quantity>124</stock_quantity>
+      <stock_quantity>123</stock_quantity>
     </offer>
     <offer id="4932500663">
       <article>4932500663</article>
@@ -33002,7 +32997,7 @@
     <offer id="4932500721">
       <article>4932500721</article>
       <price>1426</price>
-      <stock_quantity>8</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4932500722">
       <article>4932500722</article>
@@ -33012,7 +33007,7 @@
     <offer id="4932500723">
       <article>4932500723</article>
       <price>1944</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4932500735">
       <article>4932500735</article>
@@ -33905,7 +33900,7 @@
     <offer id="4932501147">
       <article>4932501147</article>
       <price>272</price>
-      <stock_quantity>407</stock_quantity>
+      <stock_quantity>400</stock_quantity>
     </offer>
     <offer id="4932501148">
       <article>4932501148</article>
@@ -34315,7 +34310,7 @@
     <offer id="4932501679">
       <article>4932501679</article>
       <price>345</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="4932501699">
       <article>4932501699</article>
@@ -34610,7 +34605,7 @@
     <offer id="4932501777">
       <article>4932501777</article>
       <price>1113</price>
-      <stock_quantity>41</stock_quantity>
+      <stock_quantity>36</stock_quantity>
     </offer>
     <offer id="4932501784">
       <article>4932501784</article>
@@ -35085,7 +35080,7 @@
     <offer id="4932502343">
       <article>4932502343</article>
       <price>2332</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4932502376">
       <article>4932502376</article>
@@ -35190,7 +35185,7 @@
     <offer id="4933368690">
       <article>4933368690</article>
       <price>39999</price>
-      <stock_quantity>50</stock_quantity>
+      <stock_quantity>49</stock_quantity>
     </offer>
     <offer id="4933375650">
       <article>4933375650</article>
@@ -35481,7 +35476,7 @@
     <offer id="4933416900">
       <article>4933416900</article>
       <price>6614</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933416972">
       <article>4933416972</article>
@@ -35616,7 +35611,7 @@
     <offer id="4933431860">
       <article>4933431860</article>
       <price>10648</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933431955">
       <article>4933431955</article>
@@ -35694,7 +35689,7 @@
       <article>4933440475</article>
       <oldprice>13281</oldprice>
       <price>10499</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>19</stock_quantity>
     </offer>
     <offer id="4933440490">
       <article>4933440490</article>
@@ -35734,7 +35729,7 @@
     <offer id="4933441310">
       <article>4933441310</article>
       <price>22819</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933441655">
       <article>4933441655</article>
@@ -35760,7 +35755,7 @@
     <offer id="4933441705">
       <article>4933441705</article>
       <price>18132</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933441710">
       <article>4933441710</article>
@@ -35770,12 +35765,12 @@
     <offer id="4933441715">
       <article>4933441715</article>
       <price>25408</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933441720">
       <article>4933441720</article>
       <price>16370</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933441725">
       <article>4933441725</article>
@@ -35871,12 +35866,12 @@
     <offer id="4933446203">
       <article>4933446203</article>
       <price>13358</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="4933446210">
       <article>4933446210</article>
       <price>25999</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>13</stock_quantity>
     </offer>
     <offer id="4933446216">
       <article>4933446216</article>
@@ -35947,7 +35942,7 @@
     <offer id="4933447836">
       <article>4933447836</article>
       <price>16315</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="4933447891">
       <article>4933447891</article>
@@ -36180,7 +36175,7 @@
     <offer id="4933451391">
       <article>4933451391</article>
       <price>16541</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933451394">
       <article>4933451394</article>
@@ -36200,7 +36195,7 @@
     <offer id="4933451423">
       <article>4933451423</article>
       <price>17999</price>
-      <stock_quantity>12</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4933451524">
       <article>4933451524</article>
@@ -36272,7 +36267,7 @@
       <article>4933451900</article>
       <oldprice>5216</oldprice>
       <price>4499</price>
-      <stock_quantity>49</stock_quantity>
+      <stock_quantity>47</stock_quantity>
     </offer>
     <offer id="4933451902">
       <article>4933451902</article>
@@ -36282,7 +36277,7 @@
     <offer id="4933451903">
       <article>4933451903</article>
       <price>10999</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>19</stock_quantity>
     </offer>
     <offer id="4933451906">
       <article>4933451906</article>
@@ -36362,7 +36357,7 @@
     <offer id="4933459208">
       <article>4933459208</article>
       <price>17969</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933459209">
       <article>4933459209</article>
@@ -36377,7 +36372,7 @@
     <offer id="4933459213">
       <article>4933459213</article>
       <price>9376</price>
-      <stock_quantity>13</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4933459215">
       <article>4933459215</article>
@@ -36509,12 +36504,12 @@
     <offer id="4933459635">
       <article>4933459635</article>
       <price>17450</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>10</stock_quantity>
     </offer>
     <offer id="4933459637">
       <article>4933459637</article>
       <price>15347</price>
-      <stock_quantity>10</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="4933459638">
       <article>4933459638</article>
@@ -36564,7 +36559,7 @@
     <offer id="4933459729">
       <article>4933459729</article>
       <price>19999</price>
-      <stock_quantity>22</stock_quantity>
+      <stock_quantity>21</stock_quantity>
     </offer>
     <offer id="4933459730">
       <article>4933459730</article>
@@ -36580,7 +36575,7 @@
     <offer id="4933459760">
       <article>4933459760</article>
       <price>8662</price>
-      <stock_quantity>50</stock_quantity>
+      <stock_quantity>51</stock_quantity>
     </offer>
     <offer id="4933459761">
       <article>4933459761</article>
@@ -36591,12 +36586,12 @@
       <article>4933459771</article>
       <oldprice>9475</oldprice>
       <price>8299</price>
-      <stock_quantity>26</stock_quantity>
+      <stock_quantity>25</stock_quantity>
     </offer>
     <offer id="4933459772">
       <article>4933459772</article>
       <price>24380</price>
-      <stock_quantity>16</stock_quantity>
+      <stock_quantity>11</stock_quantity>
     </offer>
     <offer id="4933459794">
       <article>4933459794</article>
@@ -36813,7 +36808,7 @@
       <article>4933464405</article>
       <oldprice>24102</oldprice>
       <price>20699</price>
-      <stock_quantity>100</stock_quantity>
+      <stock_quantity>83</stock_quantity>
     </offer>
     <offer id="4933464514">
       <article>4933464514</article>
@@ -36869,7 +36864,7 @@
     <offer id="4933464618">
       <article>4933464618</article>
       <price>11660</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="4933464619">
       <article>4933464619</article>
@@ -37421,7 +37416,7 @@
     <offer id="4933478092">
       <article>4933478092</article>
       <price>33919</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933478094">
       <article>4933478094</article>
@@ -37498,7 +37493,7 @@
       <article>4933478187</article>
       <oldprice>21539</oldprice>
       <price>16699</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="4933478188">
       <article>4933478188</article>
@@ -37750,12 +37745,12 @@
       <article>4933478436</article>
       <oldprice>14807</oldprice>
       <price>12399</price>
-      <stock_quantity>139</stock_quantity>
+      <stock_quantity>138</stock_quantity>
     </offer>
     <offer id="4933478437">
       <article>4933478437</article>
       <price>23532</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4933478438">
       <article>4933478438</article>
@@ -37785,7 +37780,7 @@
     <offer id="4933478444">
       <article>4933478444</article>
       <price>30576</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4933478446">
       <article>4933478446</article>
@@ -37806,7 +37801,7 @@
       <article>4933478450</article>
       <oldprice>34003</oldprice>
       <price>24999</price>
-      <stock_quantity>143</stock_quantity>
+      <stock_quantity>139</stock_quantity>
     </offer>
     <offer id="4933478452">
       <article>4933478452</article>
@@ -37876,7 +37871,7 @@
     <offer id="4933478587">
       <article>4933478587</article>
       <price>5684</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4933478596">
       <article>4933478596</article>
@@ -37941,7 +37936,7 @@
     <offer id="4933478750">
       <article>4933478750</article>
       <price>10863</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933478753">
       <article>4933478753</article>
@@ -38032,7 +38027,7 @@
       <article>4933478887</article>
       <oldprice>24161</oldprice>
       <price>18999</price>
-      <stock_quantity>40</stock_quantity>
+      <stock_quantity>41</stock_quantity>
     </offer>
     <offer id="4933478888">
       <article>4933478888</article>
@@ -38153,7 +38148,7 @@
     <offer id="4933478991">
       <article>4933478991</article>
       <price>19999</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933478992">
       <article>4933478992</article>
@@ -38303,11 +38298,6 @@
     <offer id="4933479586">
       <article>4933479586</article>
       <price>23328</price>
-      <stock_quantity>0</stock_quantity>
-    </offer>
-    <offer id="4933479587">
-      <article>4933479587</article>
-      <price>42736</price>
       <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933479588">
@@ -38463,7 +38453,7 @@
     <offer id="4933479767">
       <article>4933479767</article>
       <price>5968</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4933479768">
       <article>4933479768</article>
@@ -38518,12 +38508,12 @@
     <offer id="4933479859">
       <article>4933479859</article>
       <price>15899</price>
-      <stock_quantity>28</stock_quantity>
+      <stock_quantity>24</stock_quantity>
     </offer>
     <offer id="4933479860">
       <article>4933479860</article>
       <price>29999</price>
-      <stock_quantity>24</stock_quantity>
+      <stock_quantity>20</stock_quantity>
     </offer>
     <offer id="4933479862">
       <article>4933479862</article>
@@ -38579,12 +38569,12 @@
     <offer id="4933479874">
       <article>4933479874</article>
       <price>16430</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933479875">
       <article>4933479875</article>
       <price>16754</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933479876">
       <article>4933479876</article>
@@ -38600,7 +38590,7 @@
     <offer id="4933479898">
       <article>4933479898</article>
       <price>5400</price>
-      <stock_quantity>18</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="4933479902">
       <article>4933479902</article>
@@ -38611,7 +38601,7 @@
     <offer id="4933479963">
       <article>4933479963</article>
       <price>5002</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933479966">
       <article>4933479966</article>
@@ -39041,7 +39031,7 @@
     <offer id="4933492522">
       <article>4933492522</article>
       <price>32999</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933492528">
       <article>4933492528</article>
@@ -39052,13 +39042,13 @@
       <article>4933492643</article>
       <oldprice>11323</oldprice>
       <price>8299</price>
-      <stock_quantity>113</stock_quantity>
+      <stock_quantity>112</stock_quantity>
     </offer>
     <offer id="4933492644">
       <article>4933492644</article>
       <oldprice>24116</oldprice>
       <price>20499</price>
-      <stock_quantity>36</stock_quantity>
+      <stock_quantity>37</stock_quantity>
     </offer>
     <offer id="4933492645">
       <article>4933492645</article>
@@ -39068,7 +39058,7 @@
     <offer id="4933492646">
       <article>4933492646</article>
       <price>23589</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>3</stock_quantity>
     </offer>
     <offer id="4933492647">
       <article>4933492647</article>
@@ -39099,7 +39089,7 @@
       <article>4933492783</article>
       <oldprice>32839</oldprice>
       <price>28999</price>
-      <stock_quantity>184</stock_quantity>
+      <stock_quantity>183</stock_quantity>
     </offer>
     <offer id="4933492785">
       <article>4933492785</article>
@@ -39177,7 +39167,7 @@
       <article>4933492825</article>
       <oldprice>20068</oldprice>
       <price>15599</price>
-      <stock_quantity>74</stock_quantity>
+      <stock_quantity>68</stock_quantity>
     </offer>
     <offer id="4933492826">
       <article>4933492826</article>
@@ -39214,7 +39204,7 @@
     <offer id="4933492835">
       <article>4933492835</article>
       <price>16999</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4933492836">
       <article>4933492836</article>
@@ -39245,7 +39235,7 @@
     <offer id="4933492842">
       <article>4933492842</article>
       <price>12032</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933492843">
       <article>4933492843</article>
@@ -39594,7 +39584,7 @@
     <offer id="4933493591">
       <article>4933493591</article>
       <price>9038</price>
-      <stock_quantity>72</stock_quantity>
+      <stock_quantity>73</stock_quantity>
     </offer>
     <offer id="4933493593">
       <article>4933493593</article>
@@ -39604,7 +39594,7 @@
     <offer id="4933493595">
       <article>4933493595</article>
       <price>29999</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933493600">
       <article>4933493600</article>
@@ -39705,7 +39695,7 @@
       <article>4933498057</article>
       <oldprice>14447</oldprice>
       <price>12699</price>
-      <stock_quantity>151</stock_quantity>
+      <stock_quantity>149</stock_quantity>
     </offer>
     <offer id="4933498058">
       <article>4933498058</article>
@@ -39721,7 +39711,7 @@
       <article>4933498060</article>
       <oldprice>16832</oldprice>
       <price>12599</price>
-      <stock_quantity>66</stock_quantity>
+      <stock_quantity>65</stock_quantity>
     </offer>
     <offer id="4933498061">
       <article>4933498061</article>
@@ -39772,7 +39762,7 @@
     <offer id="4933498142">
       <article>4933498142</article>
       <price>77379</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933498144">
       <article>4933498144</article>
@@ -39867,12 +39857,12 @@
     <offer id="4933498253">
       <article>4933498253</article>
       <price>16851</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933498254">
       <article>4933498254</article>
       <price>29150</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933498303">
       <article>4933498303</article>
@@ -40004,7 +39994,7 @@
     <offer id="4933498582">
       <article>4933498582</article>
       <price>21147</price>
-      <stock_quantity>0</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933498583">
       <article>4933498583</article>
@@ -40122,12 +40112,12 @@
     <offer id="4933498939">
       <article>4933498939</article>
       <price>14699</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933498940">
       <article>4933498940</article>
       <price>21200</price>
-      <stock_quantity>4</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933498942">
       <article>4933498942</article>
@@ -40167,12 +40157,12 @@
     <offer id="4933498973">
       <article>4933498973</article>
       <price>11024</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="4933498974">
       <article>4933498974</article>
       <price>17999</price>
-      <stock_quantity>41</stock_quantity>
+      <stock_quantity>40</stock_quantity>
     </offer>
     <offer id="4933498979">
       <article>4933498979</article>
@@ -40182,7 +40172,7 @@
     <offer id="4933498980">
       <article>4933498980</article>
       <price>21147</price>
-      <stock_quantity>9</stock_quantity>
+      <stock_quantity>8</stock_quantity>
     </offer>
     <offer id="4933498982">
       <article>4933498982</article>
@@ -40252,7 +40242,7 @@
     <offer id="4933499158">
       <article>4933499158</article>
       <price>11999</price>
-      <stock_quantity>16</stock_quantity>
+      <stock_quantity>15</stock_quantity>
     </offer>
     <offer id="4933499161">
       <article>4933499161</article>
@@ -40268,12 +40258,12 @@
       <article>4933499163</article>
       <oldprice>15345</oldprice>
       <price>12699</price>
-      <stock_quantity>120</stock_quantity>
+      <stock_quantity>119</stock_quantity>
     </offer>
     <offer id="4933499164">
       <article>4933499164</article>
       <price>17999</price>
-      <stock_quantity>70</stock_quantity>
+      <stock_quantity>69</stock_quantity>
     </offer>
     <offer id="4933499175">
       <article>4933499175</article>
@@ -40548,7 +40538,7 @@
     <offer id="4933499689">
       <article>4933499689</article>
       <price>6999</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>4</stock_quantity>
     </offer>
     <offer id="4933499690">
       <article>4933499690</article>
@@ -40644,7 +40634,7 @@
     <offer id="4933500161">
       <article>4933500161</article>
       <price>1848</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>7</stock_quantity>
     </offer>
     <offer id="4933500162">
       <article>4933500162</article>
@@ -40740,7 +40730,7 @@
     <offer id="4933500560">
       <article>4933500560</article>
       <price>13699</price>
-      <stock_quantity>6</stock_quantity>
+      <stock_quantity>5</stock_quantity>
     </offer>
     <offer id="4933500562">
       <article>4933500562</article>
@@ -40876,7 +40866,7 @@
     <offer id="4933502337">
       <article>4933502337</article>
       <price>14787</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="4933502338">
       <article>4933502338</article>
@@ -40897,7 +40887,7 @@
       <article>4933502730</article>
       <oldprice>11533</oldprice>
       <price>9599</price>
-      <stock_quantity>149</stock_quantity>
+      <stock_quantity>148</stock_quantity>
     </offer>
     <offer id="49472205">
       <article>49472205</article>
@@ -40977,7 +40967,7 @@
     <offer id="49560032">
       <article>49560032</article>
       <price>687</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>0</stock_quantity>
     </offer>
     <offer id="49560037">
       <article>49560037</article>
@@ -41057,12 +41047,12 @@
     <offer id="49560112">
       <article>49560112</article>
       <price>932</price>
-      <stock_quantity>3</stock_quantity>
+      <stock_quantity>2</stock_quantity>
     </offer>
     <offer id="49560113">
       <article>49560113</article>
       <price>1000</price>
-      <stock_quantity>5</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="49560117">
       <article>49560117</article>
@@ -41117,7 +41107,7 @@
     <offer id="49560159">
       <article>49560159</article>
       <price>1027</price>
-      <stock_quantity>56</stock_quantity>
+      <stock_quantity>55</stock_quantity>
     </offer>
     <offer id="49560163">
       <article>49560163</article>
@@ -41227,7 +41217,7 @@
     <offer id="49560260">
       <article>49560260</article>
       <price>2300</price>
-      <stock_quantity>7</stock_quantity>
+      <stock_quantity>6</stock_quantity>
     </offer>
     <offer id="49560290">
       <article>49560290</article>
@@ -41447,7 +41437,7 @@
     <offer id="49565130">
       <article>49565130</article>
       <price>620</price>
-      <stock_quantity>14</stock_quantity>
+      <stock_quantity>12</stock_quantity>
     </offer>
     <offer id="49565140">
       <article>49565140</article>
@@ -41462,7 +41452,7 @@
     <offer id="49565152">
       <article>49565152</article>
       <price>676</price>
-      <stock_quantity>11</stock_quantity>
+      <stock_quantity>9</stock_quantity>
     </offer>
     <offer id="49565155">
       <article>49565155</article>
@@ -41487,12 +41477,12 @@
     <offer id="49565169">
       <article>49565169</article>
       <price>698</price>
-      <stock_quantity>25</stock_quantity>
+      <stock_quantity>24</stock_quantity>
     </offer>
     <offer id="49565170">
       <article>49565170</article>
       <price>689</price>
-      <stock_quantity>21</stock_quantity>
+      <stock_quantity>17</stock_quantity>
     </offer>
     <offer id="49565175">
       <article>49565175</article>
@@ -41562,7 +41552,7 @@
     <offer id="49568995">
       <article>49568995</article>
       <price>670</price>
-      <stock_quantity>2</stock_quantity>
+      <stock_quantity>1</stock_quantity>
     </offer>
     <offer id="49569045">
       <article>49569045</article>
