@@ -7882,7 +7882,7 @@
       <article>4932430064</article>
       <oldprice>2681</oldprice>
       <price>2299</price>
-      <stock_quantity>1</stock_quantity>
+      <stock_quantity>85</stock_quantity>
     </offer>
     <offer id="4932430065">
       <article>4932430065</article>
@@ -9118,7 +9118,7 @@
       <article>4932451242</article>
       <oldprice>11395</oldprice>
       <price>9299</price>
-      <stock_quantity>24</stock_quantity>
+      <stock_quantity>23</stock_quantity>
     </offer>
     <offer id="4932451286">
       <article>4932451286</article>
@@ -40902,11 +40902,6 @@
       <price>63999</price>
       <stock_quantity>129</stock_quantity>
     </offer>
-    <offer id="4933499453">
-      <article>4933499453</article>
-      <price>24999</price>
-      <stock_quantity>0</stock_quantity>
-    </offer>
     <offer id="4933499683">
       <article>4933499683</article>
       <price>5999</price>
@@ -41287,8 +41282,8 @@
     </offer>
     <offer id="4933502730">
       <article>4933502730</article>
-      <oldprice>11533</oldprice>
-      <price>9599</price>
+      <oldprice>12013</oldprice>
+      <price>9999</price>
       <stock_quantity>147</stock_quantity>
     </offer>
     <offer id="49472205">
